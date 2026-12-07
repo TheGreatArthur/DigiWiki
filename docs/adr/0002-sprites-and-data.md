@@ -1,6 +1,6 @@
 # 0002. Placeholder procedural sprites, data entered as typed TS modules
 Date: 2026-12-07
-Status: Accepted
+Status: Superseded by 0003
 
 ## Context
 Official sprites and artworks are © Bandai. Reference sites (e.g. humulos.com) host them, but copying
