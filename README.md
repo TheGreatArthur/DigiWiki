@@ -14,15 +14,16 @@ Evolution database for the Digimon Color V-Pets, with a Digimon Story: Time Stra
 - Official Color sprites (animated), LCD backgrounds and artworks.
 - De-Digivolution / Base / Digivolution navigator with exact requirements for every branch, including Jogress and cross-version links.
 - Stats per Digimon (power, weight, DP, heal doses, sleep time, hunger/strength loss).
-- Digivolution history from the egg, keyboard navigation (Q/E, arrows, Enter, Esc).
+- Digivolution history from the egg, roster drawer, keyboard navigation (Q/E versions, 1–4 series, R roster, arrows, Enter, Esc).
+- Mobile layout: first tap previews, second tap Digivolves.
 - V-Pet game: in progress.
 
 ## Architecture
 ```mermaid
 flowchart LR
-  H[humulos.com] -->|scripts/humulos| J[src/data/generated/dataset.json]
+  H[humulos.com] -->|scripts/humulos| J[public/data/*.json + src/data/index.json]
   H -->|scripts/humulos| I[public/img]
-  J --> D[src/data/index.ts]
+  J -->|fetched per version| D[src/data/index.ts]
   D --> UI[Database page]
   I --> UI
 ```

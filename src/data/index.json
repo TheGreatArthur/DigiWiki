@@ -1,0 +1,228 @@
+{
+ "series": [
+  {
+   "id": "original",
+   "name": "Digital Monster Color",
+   "maxPower": 200,
+   "maxDP": 50
+  },
+  {
+   "id": "pendulum",
+   "name": "Pendulum Color",
+   "maxPower": 205,
+   "maxDP": 70
+  },
+  {
+   "id": "xros",
+   "name": "Xros Wars 15th Edition",
+   "maxPower": 225,
+   "maxDP": 0
+  },
+  {
+   "id": "special",
+   "name": "Special Editions",
+   "maxPower": 220,
+   "maxDP": 70
+  }
+ ],
+ "versions": [
+  {
+   "id": "dmc-c1",
+   "series": "original",
+   "name": "Ver.1",
+   "egg": "/img/dot/dmc/digitama_c1.gif",
+   "background": "/img/dot/dmc/ui/bg_ver1_day.png",
+   "icon": "/img/dot/dmc/bota.gif",
+   "count": 18
+  },
+  {
+   "id": "dmc-c2",
+   "series": "original",
+   "name": "Ver.2",
+   "egg": "/img/dot/dmc/digitama_c2.gif",
+   "background": "/img/dot/dmc/ui/bg_ver2_day.png",
+   "icon": "/img/dot/dmc/puni.gif",
+   "count": 18
+  },
+  {
+   "id": "dmc-c3",
+   "series": "original",
+   "name": "Ver.3",
+   "egg": "/img/dot/dmc/digitama_c3.gif",
+   "background": "/img/dot/dmc/ui/bg_ver3_day.png",
+   "icon": "/img/dot/dmc/poyo.gif",
+   "count": 20
+  },
+  {
+   "id": "dmc-c4",
+   "series": "original",
+   "name": "Ver.4",
+   "egg": "/img/dot/dmc/digitama_c4.gif",
+   "background": "/img/dot/dmc/ui/bg_ver4_day.png",
+   "icon": "/img/dot/dmc/yura.gif",
+   "count": 19
+  },
+  {
+   "id": "dmc-c5",
+   "series": "original",
+   "name": "Ver.5",
+   "egg": "/img/dot/dmc/digitama_c5.gif",
+   "background": "/img/dot/dmc/ui/bg_ver5_day.png",
+   "icon": "/img/dot/dmc/zuru.gif",
+   "count": 19
+  },
+  {
+   "id": "penc-nspc",
+   "series": "pendulum",
+   "name": "Nature Spirits",
+   "egg": "/img/dot/penc/digitama_nspc.gif",
+   "background": "/img/dot/penc/ui/bg_nsp_day.png",
+   "icon": "/img/dot/penc/bubb.gif",
+   "count": 33
+  },
+  {
+   "id": "penc-dsac",
+   "series": "pendulum",
+   "name": "Deep Savers",
+   "egg": "/img/dot/penc/digitama_dsac.gif",
+   "background": "/img/dot/penc/ui/bg_dsa_day.png",
+   "icon": "/img/dot/penc/pitch.gif",
+   "count": 33
+  },
+  {
+   "id": "penc-nsoc",
+   "series": "pendulum",
+   "name": "Nightmare Soldiers",
+   "egg": "/img/dot/penc/digitama_nsoc.gif",
+   "background": "/img/dot/penc/ui/bg_nso_day.png",
+   "icon": "/img/dot/penc/moku.gif",
+   "count": 33
+  },
+  {
+   "id": "penc-wguc",
+   "series": "pendulum",
+   "name": "Wind Guardians",
+   "egg": "/img/dot/penc/digitama_wguc.gif",
+   "background": "/img/dot/penc/ui/bg_wgu_day.png",
+   "icon": "/img/dot/penc/nyoki.gif",
+   "count": 33
+  },
+  {
+   "id": "penc-memc",
+   "series": "pendulum",
+   "name": "Metal Empire",
+   "egg": "/img/dot/penc/digitama_memc.gif",
+   "background": "/img/dot/penc/ui/bg_mem_day.png",
+   "icon": "/img/dot/penc/choro.gif",
+   "count": 32
+  },
+  {
+   "id": "penc-vbuc",
+   "series": "pendulum",
+   "name": "Virus Busters",
+   "egg": "/img/dot/penc/digitama_vbuc.gif",
+   "background": "/img/dot/penc/ui/bg_vbu_day.png",
+   "icon": "/img/dot/penc/yukimibota.gif",
+   "count": 34
+  },
+  {
+   "id": "penc-swac",
+   "series": "pendulum",
+   "name": "Saiyu Warriors",
+   "egg": "/img/dot/penc/digitama_swac.gif",
+   "background": "/img/dot/penc/ui/bg_swa_day.png",
+   "icon": "/img/dot/penc/fuka.gif",
+   "count": 34
+  },
+  {
+   "id": "penc-tbrc",
+   "series": "pendulum",
+   "name": "Toho Braves",
+   "egg": "/img/dot/penc/digitama_tbrc.gif",
+   "background": "/img/dot/penc/ui/bg_tbr_day.png",
+   "icon": "/img/dot/penc/tomori.gif",
+   "count": 32
+  },
+  {
+   "id": "penc-cwac",
+   "series": "pendulum",
+   "name": "Celestial Walker",
+   "egg": null,
+   "background": "/img/dot/penc/ui/bg_lgray.png",
+   "icon": "/img/dot/penc/moku.gif",
+   "count": 34
+  },
+  {
+   "id": "penc-asec",
+   "series": "pendulum",
+   "name": "Astral Sentinel",
+   "egg": null,
+   "background": "/img/dot/penc/ui/bg_lgray.png",
+   "icon": "/img/dot/penc/rele.gif",
+   "count": 35
+  },
+  {
+   "id": "dmxw-xhe",
+   "series": "xros",
+   "name": "Xros Heart",
+   "egg": null,
+   "background": "/img/dot/dmxw/ui/bg_grass_day.png",
+   "icon": "/img/dot/dmxw/chibick.gif",
+   "count": 11
+  },
+  {
+   "id": "dmxw-bfl",
+   "series": "xros",
+   "name": "Blue Flare",
+   "egg": null,
+   "background": "/img/dot/dmxw/ui/bg_grass_day.png",
+   "icon": "/img/dot/dmxw/chibick.gif",
+   "count": 6
+  },
+  {
+   "id": "dmxw-xros",
+   "series": "xros",
+   "name": "DigiXros",
+   "egg": null,
+   "background": "/img/dot/dmxw/ui/bg_grass_day.png",
+   "icon": "/img/dot/dmxw/shout.gif",
+   "count": 23
+  },
+  {
+   "id": "dmgz-gz70",
+   "series": "special",
+   "name": "Godzilla 70th Edition",
+   "egg": "/img/dot/dmgz/digitama_godzilla.gif",
+   "background": "/img/dot/dmgz/ui/bg00_day.png",
+   "icon": "/img/dot/dmgz/bota.gif",
+   "count": 34
+  },
+  {
+   "id": "pengz-godzilla",
+   "series": "special",
+   "name": "Pendulum Godzilla \u00b7 Godzilla",
+   "egg": "/img/dot/pengz/digitama_godzilla.gif",
+   "background": "/img/dot/pengz/ui/bg01_day.png",
+   "icon": "/img/dot/pengz/bota.gif",
+   "count": 35
+  },
+  {
+   "id": "pengz-ghidorah",
+   "series": "special",
+   "name": "Pendulum Godzilla \u00b7 Ghidorah",
+   "egg": "/img/dot/pengz/digitama_ghidorah.gif",
+   "background": "/img/dot/pengz/ui/bg03_day.png",
+   "icon": "/img/dot/pengz/puni.gif",
+   "count": 27
+  },
+  {
+   "id": "dmh-mh20",
+   "series": "special",
+   "name": "Monster Hunter 20th Edition",
+   "egg": null,
+   "background": "/img/dot/dmh/ui/162.png",
+   "icon": "/img/dot/dmh/egg_i.gif",
+   "count": 38
+  }
+ ]
+}

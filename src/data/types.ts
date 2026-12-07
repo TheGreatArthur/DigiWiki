@@ -1,10 +1,11 @@
 export interface EvoLink {
   id: string;
   name: string;
-  /** Each entry is one alternative set of requirements ("choose one"). */
+  /** Each entry is one alternative set of requirements. */
   reqs: string[];
-  /** false when the target lives on another device/version (Jogress, DigiXros…). */
-  inChart: boolean;
+  versionId: string;
+  sprite: string | null;
+  attribute: string | null;
 }
 
 export interface Digimon {
@@ -21,22 +22,24 @@ export interface Digimon {
   evolvesTo: EvoLink[];
 }
 
-export interface Version {
+export interface VersionMeta {
   id: string;
   series: string;
   name: string;
   egg: string | null;
   background: string | null;
-  roster: string[];
+  icon: string | null;
+  count: number;
+}
+
+export interface Version {
+  id: string;
   digimon: Digimon[];
 }
 
 export interface Series {
   id: string;
   name: string;
-}
-
-export interface Dataset {
-  series: Series[];
-  versions: Version[];
+  maxPower: number;
+  maxDP: number;
 }
