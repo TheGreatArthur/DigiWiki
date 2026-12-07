@@ -2,11 +2,14 @@
 
 ## [Unreleased]
 
+## [0.2.0] - 2026-12-07
+### Changed
+- New interface modelled on Digimon Story: Time Stranger's Digivolution screen; English only.
+- Data and assets now imported from Humulos: 22 Color charts, 601 Digimon, real sprites and artworks.
+### Removed
+- Retro 2000s theme, placeholder sprites, home page texts.
+- V-Pet prototype (page now shows "In progress").
+
 ## [0.1.0] - 2026-12-07
 ### Added
-- Y2K / retro-futuristic site shell (chrome logo, marquee, CRT scanlines, window panels).
-- Digi-Dex: series tabs, version picker, interactive evolution tree with conditions (DMC Ver.1–5).
-- Pendulum COLOR partial rosters; Digimon X and Special editions as placeholders.
-- Online V-Pet: hatch, feed, protein, training mini-game, battles, cleaning, care-mistake calls,
-  condition-based evolution, localStorage save with offline catch-up, turbo mode.
-- Game engine unit tests and dataset integrity tests.
+- First prototype: evolution trees for DMC Ver.1–5 and a local V-Pet.

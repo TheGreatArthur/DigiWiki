@@ -1,57 +1,55 @@
-# DigiVault
+# DigiWiki
 
-> A Y2K-style encyclopedia of Digimon COLOR V-Pets — and an online virtual pet you can feed and train.
+Evolution database for the Digimon Color V-Pets, with a Digimon Story: Time Stranger–style interface.
 
-![CI](https://github.com/TheGreatArthur/digivault/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/TheGreatArthur/DigiWiki/actions/workflows/ci.yml/badge.svg)
 ![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)
 
-**Live demo:** https://digivault-swart.vercel.app
+**Live:** https://digivault-swart.vercel.app
 
-| Digi-Dex | Online V-Pet |
-|---|---|
-| ![Dex](docs/screenshot-dex.png) | ![Pet](docs/screenshot-pet.png) |
+![Database](docs/screenshot.png)
 
 ## Features
-- **Digi-Dex** — every Digimon COLOR series (Original Ver.1–5, Pendulum, X, Special/Event) with an interactive evolution tree.
-- **Evolution conditions** — care mistakes, training, overfeed, battles and win ratio for each branch.
-- **Online V-Pet** — hatch an egg, feed, give protein, train (timing mini-game), battle, clean; ignored calls become care mistakes.
-- **Real evolution logic** — your pet evolves using the same condition data shown in the Dex.
-- **Persistent** — saved in `localStorage`, time spent away is replayed when you come back. Turbo mode for demos.
-- **Retro-futuristic UI** — chrome logo, marquee, CRT scanlines, LCD screen, beveled buttons.
+- 22 Color charts, 601 Digimon: Digital Monster Color Ver.1–5, Pendulum Color (10 versions), Xros Wars 15th Edition, Godzilla and Monster Hunter editions.
+- Official Color sprites (animated), LCD backgrounds and artworks.
+- De-Digivolution / Base / Digivolution navigator with exact requirements for every branch, including Jogress and cross-version links.
+- Stats per Digimon (power, weight, DP, heal doses, sleep time, hunger/strength loss).
+- Digivolution history from the egg, keyboard navigation (Q/E, arrows, Enter, Esc).
+- V-Pet game: in progress.
 
 ## Architecture
 ```mermaid
 flowchart LR
-  data[src/data/digimon.ts<br/>versions + evolution trees] --> dex[Dex page<br/>EvoTree]
-  data --> engine[src/game/engine.ts<br/>pure game rules]
-  engine --> pet[Pet page<br/>device UI]
-  pet <--> ls[(localStorage)]
+  H[humulos.com] -->|scripts/humulos| J[src/data/generated/dataset.json]
+  H -->|scripts/humulos| I[public/img]
+  J --> D[src/data/index.ts]
+  D --> UI[Database page]
+  I --> UI
 ```
-The game engine is pure TypeScript (no React), so every rule is unit-tested.
 
 ## Stack
-Vite · React 18 · TypeScript (strict) · Vitest · GitHub Actions · Vercel
+Vite · React 18 · TypeScript · Vitest · GitHub Actions · Vercel
 
 ## Quick start
-Prerequisites: Node 22+.
+Node 22+.
 ```bash
-make dev   # = npm ci && npm run dev  → http://localhost:5173
+make dev
 ```
 
 ## Tests
 ```bash
-make test  # Vitest + coverage
-make lint  # TypeScript type-check
+make test
+make lint
 ```
 
-## Decisions
-See [docs/adr/](docs/adr/).
+## Data
+Imported from [Humulos](https://humulos.com/digimon/) — see [scripts/humulos](scripts/humulos/README.md).
+Decisions: [docs/adr](docs/adr/).
 
-## Roadmap / known limits
-- [ ] Verify every evolution condition against a reference (`verified: false` for now)
-- [ ] Full Pendulum COLOR, Digimon X and Event trees, Ultimate/Mega forms
-- [ ] Real pixel sprites & artworks (placeholders are procedural — see ADR 0002)
-- [ ] Player accounts (Supabase), cloud save, online battles, sleep cycle
+## Roadmap
+- [ ] V-Pet game (feed, train, battle, evolve with these requirements)
+- [ ] Accounts and cloud save
+- [ ] Search across all versions
 
 ## License
-MIT — unofficial fan project. Digimon © Bandai / Toei Animation.
+Code: MIT. Digimon, sprites and artworks © Bandai / Toei Animation; data and assets collected by Humulos. Unofficial fan project.

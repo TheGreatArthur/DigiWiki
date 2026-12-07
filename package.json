@@ -1,7 +1,7 @@
 {
-  "name": "digivault",
-  "version": "0.1.0",
-  "description": "Y2K-style Digimon V-Pet encyclopedia and online virtual pet game",
+  "name": "digiwiki",
+  "version": "0.2.0",
+  "description": "Digimon Color V-Pet evolution database and online V-Pet",
   "scripts": {
     "dev": "vite",
     "build": "tsc --noEmit && vite build",
