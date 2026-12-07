@@ -1,6 +1,6 @@
 # Humulos data import
 
-The dataset (`src/data/generated/dataset.json`) and images (`public/img/`) are imported from
+The dataset (`public/data/<version>.json` + `src/data/index.json`) and images (`public/img/`) are imported from
 [humulos.com/digimon](https://humulos.com/digimon/). Sprites and artworks are © Bandai.
 
 Run from an empty working directory (`WORK`), Python 3 + Pillow:
@@ -13,7 +13,11 @@ python3 -I $REPO/scripts/humulos/scrape.py .        # detail cards -> cards.json
 python3 -I $REPO/scripts/humulos/fix.py .           # Pendulum cards that need their chart version
 python3 -I $REPO/scripts/humulos/dl.py images.txt $REPO/public/img   # after a first build.py run
 python3 -I $REPO/scripts/humulos/arts.py $REPO/public/img/art         # white background -> transparent WebP
-python3 -I $REPO/scripts/humulos/build.py . $REPO/src/data/generated $REPO/public
+python3 -I $REPO/scripts/humulos/build.py . $REPO/public
 ```
 
 
+
+## Known gaps
+Humulos has no image for the Celestial Walker and Astral Sentinel eggs, nor for Apollomon Whispered's second frame.
+The selector falls back to the chart's first sprite, and the tile shows a still sprite.

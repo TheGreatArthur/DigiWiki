@@ -1,6 +1,6 @@
 # 0003. Import evolution data and assets from Humulos, self-hosted
 Date: 2026-12-07
-Status: Accepted
+Status: Accepted — data layout superseded by 0004
 
 ## Context
 The procedural placeholder sprites (ADR 0002) and hand-entered conditions were not good enough:

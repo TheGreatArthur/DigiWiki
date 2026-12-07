@@ -13,6 +13,7 @@ for p in pages:
         egg = re.search(r'class="digitama"><img src="([^"]+)"', body)
         roster = re.search(r'Roster for:(.*?)</p>', body, re.S)
         mons = []
+        cols = [(c.start(), c.group(1)) for c in re.finditer(r'class="([a-zA-Z]+) column', body)]
         for m in re.finditer(r"digimonDetailsUnified\('([^']+)','([^']*)','([^']*)'\)(.*?)(?=digimonDetailsUnified|$)", body, re.S):
             seg = m.group(4)
             f2 = re.search(r'data-src="([^"]*/frame2/[^"]+)"', seg)
@@ -20,10 +21,11 @@ for p in pages:
             art = re.search(r'class="art[^"]*"[^>]*data-src="([^"]+)"', seg)
             bg = re.search(r"background-image:url\('([^']+)'\)", seg)
             name = re.search(r'title="([^"]+)"', seg)
+            col = next((c for pos, c in reversed(cols) if pos < m.start()), None)
             mons.append(dict(id=m.group(1), device=m.group(2), version=m.group(3),
                              name=html.unescape(name.group(1)) if name else None,
                              frame1=f1 and f1.group(1), frame2=f2 and f2.group(1),
-                             art=art and art.group(1), bg=bg and bg.group(1)))
+                             art=art and art.group(1), bg=bg and bg.group(1), column=col))
         charts.append(dict(id=cid, cls=cls, title=h4 and re.sub('<[^>]+>', '', h4.group(1)),
                            egg=egg and egg.group(1),
                            roster=roster and [html.unescape(x.strip(' \n•')) for x in re.split(r'<br>|&bull;', roster.group(1)) if x.strip(' \n•')],

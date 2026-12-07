@@ -1,6 +1,6 @@
 import { useEffect, useRef } from 'react';
 
-/** Slow drifting light specks, like the Digivolution screen background. */
+/** Rising light streaks of the Digivolution screen background. */
 export function Particles({ count = 90 }: { count?: number }) {
   const ref = useRef<HTMLCanvasElement>(null);
   useEffect(() => {
@@ -28,7 +28,7 @@ export function Particles({ count = 90 }: { count?: number }) {
         if (!still) { p.y -= p.v; p.t += 0.02; if (p.y < -0.02) { p.y = 1.02; p.x = Math.random(); } }
         ctx.globalAlpha = p.a * (0.6 + 0.4 * Math.sin(p.t));
         ctx.fillStyle = '#d8ecff';
-        ctx.fillRect(p.x * w, p.y * h, p.r, p.r * 2.2);
+        ctx.fillRect(p.x * w, p.y * h, p.r * 0.7, p.r * 9);
       }
       if (!still) raf = requestAnimationFrame(draw);
     };

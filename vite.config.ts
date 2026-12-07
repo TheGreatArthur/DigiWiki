@@ -6,6 +6,6 @@ export default defineConfig({
   plugins: [react()],
   test: {
     globals: true,
-    coverage: { include: ['src/game/**', 'src/data/**'] },
+    coverage: { include: ['src/data/**', 'src/lib/**'] },
   },
 });
