@@ -5,7 +5,7 @@ Evolution database for the Digimon Color V-Pets, with a Digimon Story: Time Stra
 ![CI](https://github.com/TheGreatArthur/DigiWiki/actions/workflows/ci.yml/badge.svg)
 ![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)
 
-**Live:** https://digivault-swart.vercel.app
+**Live:** https://digiwiki-seven.vercel.app
 
 ![Database](docs/screenshot.png)
 
